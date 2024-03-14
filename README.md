@@ -1,7 +1,11 @@
-<img src="https://github.com/sthewissen/Xamarin.Forms.DebugRainbows/blob/master/images/icon.png" width="150px" />
+# 🌴 Looking for a .NET MAUI version? 🌴
+
+We have you covered! [Just check out this new version!](https://github.com/sthewissen/Plugin.Maui.DebugRainbows)
 
 # Xamarin.Forms.DebugRainbows
 The package you didn't even know you needed!
+
+<img src="https://github.com/sthewissen/Xamarin.Forms.DebugRainbows/blob/master/images/icon.png" width="150px" />
 
 [![Build status](https://sthewissen.visualstudio.com/DebugRainbows/_apis/build/status/DebugRainbows-Deployment-CI)]() [![NuGet](https://img.shields.io/nuget/vpre/Xamarin.Forms.DebugRainbows.svg)](https://www.nuget.org/packages/Xamarin.Forms.DebugRainbows)
 
